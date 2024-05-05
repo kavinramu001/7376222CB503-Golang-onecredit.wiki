@@ -77,4 +77,8 @@ here i tested this http server code in browser for the endpoint name
 
 - Docker version
 ![Screenshot 2024-05-05 145946](https://github.com/kavinramu001/7376222CB503-Golang-onecredit/assets/168945159/034c00b9-399f-49b9-be43-342a09a6c8e0)
+ Dockerfile
+![Screenshot 2024-05-05 150603](https://github.com/kavinramu001/7376222CB503-Golang-onecredit/assets/168945159/bc95f29e-406a-4e22-b845-ff9146717ccc)
+Dockerfile-multistage
+![Screenshot 2024-05-05 152538](https://github.com/kavinramu001/7376222CB503-Golang-onecredit/assets/168945159/87bd0ac5-80f5-4c46-9c75-ab2af0f79c91)
 
