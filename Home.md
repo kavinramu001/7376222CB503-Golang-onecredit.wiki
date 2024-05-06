@@ -82,3 +82,5 @@ here i tested this http server code in browser for the endpoint name
 Dockerfile-multistage
 ![Screenshot 2024-05-05 152538](https://github.com/kavinramu001/7376222CB503-Golang-onecredit/assets/168945159/87bd0ac5-80f5-4c46-9c75-ab2af0f79c91)
 
+Reduced the size of docker image and pushed in the docker hub
+![docker](https://github.com/kavinramu001/7376222CB503-Golang-onecredit/assets/168945159/4aab6092-b9a7-4604-9f38-587b562f4b71)
